@@ -1,0 +1,80 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero{
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), 
+    rgba(0, 0, 0, 0.5)), url(Background.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+h1{
+    font-size: 4rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.timebox{
+    display: flex;
+    gap: 90px;
+}
+
+.time{
+    text-align: center;
+}
+
+.time h2{
+    font-size: 5rem;
+    font-weight: 100;
+}
+@media (max-width: 768px) {
+    h1{
+        font-size: 2.5rem; /* Reduce title size */
+        margin-bottom: 15px;
+    }
+
+    .timebox{
+        flex-direction: column; /* Stack time elements vertically */
+        gap: 30px; /* Reduce gap */
+    }
+
+    .time h2{
+        font-size: 3rem; /* Reduce time number size */
+    }
+
+    .time p{
+        font-size: 0.9rem; /* Slightly reduce label size */
+    }
+}
+@media (max-width: 480px) {
+    h1{
+        font-size: 2rem; /* Further reduce title size */
+        margin-bottom: 10px;
+    }
+
+    .hero{
+        padding: 10px; /* Reduce padding */
+    }
+
+    .timebox{
+        gap: 20px; /* Further reduce gap */
+    }
+
+    .time h2{
+        font-size: 2.5rem; /* Further reduce time number size */
+    }
+
+    .time p{
+        font-size: 0.8rem; /* Further reduce label size */
+    }
+}
